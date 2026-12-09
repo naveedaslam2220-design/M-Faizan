@@ -1,0 +1,63 @@
+FAIZAN SHOUKAT WEBSITE - HOW TO PUT IT ONLINE
+=============================================
+
+WHAT YOU NEED
+- A web hosting plan that supports PHP (almost all shared hosting does: Hostinger, Namecheap, Bluehost, SiteGround, GoDaddy and so on).
+- Your hosting login (usually cPanel, or the host's own control panel).
+
+STEP 1 - UNZIP
+Unzip faizan-portfolio.zip on your computer. You will see index.html, about.html, services.html, portfolio.html, awards.html, contact.html, api.php and the folders admin, css, js, assets, data and uploads.
+
+STEP 2 - OPEN THE FILE MANAGER
+Log in to your hosting control panel and open "File Manager". Open the folder called public_html. (If you want the site on a sub-domain or sub-folder, open that folder instead.)
+
+STEP 3 - UPLOAD
+Upload EVERYTHING you unzipped into public_html. Keep the folders exactly as they are. (Tip: upload the .zip itself, then use "Extract" in the File Manager. Make sure index.html ends up directly inside public_html, not inside another folder.)
+
+STEP 4 - FOLDER PERMISSIONS (only if saving fails later)
+The folders "data" and "uploads" must be writable. This is normally already true. If the Admin Panel says it cannot save, right-click each of those two folders in File Manager, choose "Permissions" and set them to 755 (or 775 if 755 does not work).
+
+STEP 5 - OPEN YOUR WEBSITE
+Go to your domain name in a browser. The Home page should appear.
+
+STEP 6 - OPEN THE ADMIN PANEL
+Go to: yourdomain.com/admin/
+Log in with the temporary test account:
+   Username: admin
+   Password: Admin@123
+
+STEP 7 - CHANGE THE PASSWORD STRAIGHT AWAY (do this first, before anything else)
+The first time you log in, the panel opens the "Change username and password" page and shows an orange reminder.
+1. Type the current password: Admin@123
+2. Type the username you want to use.
+3. Type a new password (at least 8 characters, ideally a mix of letters, numbers and symbols) twice.
+4. Press "Change password".
+From then on, log in with your new details. Write them down somewhere safe.
+
+QUICK TEST AFTER UPLOADING (2 minutes)
+1. Log in and change the password.
+2. Open "Contact & social", change nothing, press "Save changes". You should see "Saved. Your live website is updated."
+3. Open "Colour theme", click another theme. Open your website in another tab: the colours should have changed. Click "Charcoal Orange" to go back.
+4. Open "Profile photo", upload a picture, press Save, and check the Home page.
+If any step shows an error, see the list below.
+
+IF SOMETHING GOES WRONG
+- "Cannot reach the server": your hosting does not run PHP, or api.php was not uploaded. Ask your host to turn PHP on (version 7.3 or newer).
+- "Could not write data/site.json" or "Could not save the image": set the data and uploads folders to 775 (Step 4).
+- The panel opens but nothing you save appears on the site: press Ctrl+F5 on the website to refresh it.
+- You forgot your password: in File Manager delete the file data/auth.php. The next time anyone opens the Admin Panel, the test account (admin / Admin@123) is created again, so log in and change the password at once.
+
+KEEP IT SAFE
+- Always use HTTPS (the padlock). Most hosts give a free SSL certificate in the control panel.
+- Never share your admin password. Log out when you are finished.
+- Download a copy of the "data" and "uploads" folders now and then as a backup. They hold all your edits and images.
+
+WHAT YOU CAN CHANGE FROM THE ADMIN PANEL
+- Text on every page (Page text section).
+- Home page: key numbers, featured work (with images), testimonials, brands.
+- Services: add, remove, reorder, edit, set a price. (A price only shows on the site if you type one.)
+- Portfolio projects: add, remove, edit, change images and live links.
+- Awards: add, remove, edit.
+- Profile photo (plus position and zoom).
+- Email, WhatsApp and social links.
+- The colour theme for the whole website.
